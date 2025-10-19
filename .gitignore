@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+
+# YOLO temporary and cache files
+*.json
+*.csv
+
+# Image/frame files
+first_frame.jpg
+reference_frame.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights (optional, jika tidak ingin ikut repo)
+*.pt
+
+# Firebase credentials (sangat disarankan untuk di-ignore)
+*tugasakhir-*-firebase-adminsdk*.json
